@@ -1,0 +1,39 @@
+{
+  "name": "movie-app",
+    "private": true,
+  "license": "ISC",
+  "version": "1.0.0",
+  "description": "",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "main": "dist/server.js",
+  "author": "",
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@apollo/server": "5.5.4",
+    "bcryptjs": "3.0.3",
+    "graphql": "16.11.0",
+    "jsonwebtoken": "9.0.3",
+    "mongoose": "9.13.2"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "9.0.10",
+    "@types/node": "26.6.11",
+    "mongodb-memory-server": "11.4.0",
+    "prettier": "3.10.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "overrides": {
+    "@graphql-tools/utils": "12.0.2"
+  }
+}
